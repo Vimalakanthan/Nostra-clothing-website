@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | Nostra</title>
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="collections.css">
+    <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap"
+    rel="stylesheet">
+  <!-- FONT AWESOME CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+
+
+    <div class="container">
+    <div class="header">
+      <h1 class="head">Nostra</h1>
+    </div>
+    <div class="header-list">
+      <p class="underline"><a href="index.html">Home</a></p>
+      <p class="underline"><a href="#">New Arrival</a></p>
+      <p class="underline"><a href="#">Most Wanted</a></p>
+      <p class="underline"><a href="#">Collections</a></p>
+      <p class="underline"><a href="#">Contact Us</a></p>
+    </div>
+    <div class="header__list">
+      <input class="inputbox" type="text" placeholder="Search">
+      <i class="fa-solid fa-magnifying-glass" style="color: #000000;"></i>
+      <i class="fa-solid fa-cart-shopping" style="color: #000000;"></i>
+      <i class="fa-solid fa-user" style="color: #000000;"></i>
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+  <i class="fa-solid fa-bars"></i>
+</div>
+
+<!-- Mobile Sidebar Menu -->
+<div id="mobileMenu" class="mobile-menu">
+  <div class="close-btn" onclick="toggleMenu()">&times;</div>
+  <p><a href="#">Home</a></p>
+  <p><a href="#">New Arrival</a></p>
+  <p><a href="#">Most Wanted</a></p>
+  <p><a href="#">Collections</a></p>
+  <p><a href="#">Contact Us</a></p>
+</div>
+ 
+  </div>
+  
+  <div class="container1">
+    <div class="sidebar">
+    <h3>Category</h3>
+    <label><input type="checkbox" value="summer" class="filter" data-type="category"> Summer</label>
+    <label><input type="checkbox" value="party" class="filter" data-type="category"> Party</label>
+    <label><input type="checkbox" value="beach" class="filter" data-type="category"> Beach</label>
+
+    <h3>Colors</h3>
+    <label><input type="checkbox" value="red" class="filter" data-type="color"> Red</label>
+    <label><input type="checkbox" value="blue" class="filter" data-type="color"> Blue</label>
+    <label><input type="checkbox" value="white" class="filter" data-type="color"> White</label>
+    <label><input type="checkbox" value="green" class="filter" data-type="color"> Green</label>
+
+    <h3>Arrivals</h3>
+    <label><input type="checkbox" value="new" class="filter" data-type="arrival"> New</label>
+    <label><input type="checkbox" value="old" class="filter" data-type="arrival"> Old</label>
+</div>
+
+<!-- Products -->
+<div class="products" id="productContainer">
+    <!-- Products will be injected by JavaScript -->
+</div>
+</div>
+
+<div class="newsletter">
+  <h2>Join our News Letter</h2>
+  <p>Signup for our email newspaper to get exclusive discounts, updates, and more</p>
+  <input type="text"><br>
+  <button>Subscribe</button>
+</div>
+
+  <!-- Footer -->
+
+  <footer class="footer">
+    <ul class="footer-list">
+      <li class="footer-item"><a class="footer-item head-seven" href="">Nostra</a></li>
+      <li><a class="footertext" href="">Lorem ipsum dolor sit amet consectetur, <br>
+          adipisicing elit, Architecto.</a></li>
+    </ul>
+    <ul class="footer-list">
+      <li class="footer-item"><a class="footer-item" href="">Shop</a></li>
+      <li><a class="footertext" href="">All Collections </a></li>
+      <li><a class="footertext" href="">Winter Edition</a></li>
+      <li><a class="footertext" href="">Discount</a></li>
+    </ul>
+    <ul class="footer-list">
+      <li class="footer-item"><a class="footer-item" href="">Company</a></li>
+      <li><a class="footertext" href="">About Us</a></li>
+      <li><a class="footertext" href="">Contact</a></li>
+      <li><a class="footertext" href="">Affiliates</a></li>
+    </ul>
+    <ul class="footer-list">
+      <li class="footer-item"><a class="footer-item" href="">Support</a></li>
+      <li><a class="footertext" href="">FAQs</a></li>
+      <li><a class="footertext" href="">Cookie Policy</a></li>
+      <li><a class="footertext" href="">Terms Of Use</a></li>
+    </ul>
+      <ul class="footer-list">
+        <li class="footer-itemli">Payment Methods</li>
+        <li>
+          <img src="/images/visa.svg" alt="">
+          <img src="/images/mastercard.svg" alt="">
+          <img src="/images/paypal.svg" alt="">
+        </li>
+      </ul>
+      <div class="horizontal-line"></div>
+      <div class="footer-copyright">
+        <p>Copyright©2025. All right reserved.</p>
+      </div>
+  </footer>
+
+<script src="collections.js"></script>
+    
+</body>
+</html> 
+ 
+ 
+

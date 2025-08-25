@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/images/Logo.jpeg">
+  <!-- CSS LINK -->
+  <link rel="stylesheet" href="style.css">
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap"
+    rel="stylesheet">
+  <!-- FONT AWESOME CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Nostra</title>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+
+<!-- Hamburger Menu Icon (visible on mobile) -->
+
+
+<div id="top-banner" class="top-banner">
+  <span>Sign up and <strong>GET 20% OFF</strong> for your first order. <a href="#">Sign up now</a></span>
+  <button class="close-btn1" onclick="closeBanner()">x</button>
+</div>
+
+
+
+  <div class="container">
+    <div class="header">
+      <h1 class="head">Nostra</h1>
+    </div>
+    <div class="header-list">
+      <p class="underline"><a href="#">Home</a></p>
+      <p class="underline"><a href="#">New Arrival</a></p>
+      <p class="underline"><a href="#">Most Wanted</a></p>
+      <p class="underline"><a href="collections.html">Collections</a></p>
+      <p class="underline"><a href="#">Contact Us</a></p>
+    </div>
+    <div class="header__list">
+      <input class="inputbox" type="text" placeholder="Search">
+      <i class="fa-solid fa-magnifying-glass" style="color: #000000;"></i>
+      <i class="fa-solid fa-cart-shopping" style="color: #000000;"></i>
+      <i class="fa-solid fa-user" style="color: #000000;"></i>
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+  <i class="fa-solid fa-bars"></i>
+</div>
+
+<!-- Mobile Sidebar Menu -->
+<div id="mobileMenu" class="mobile-menu">
+  <div class="close-btn" onclick="toggleMenu()">&times;</div>
+  <p><a href="#">Home</a></p>
+  <p><a href="#">New Arrival</a></p>
+  <p><a href="#">Most Wanted</a></p>
+  <p><a href="collections.html">Collections</a></p>
+  <p><a href="#">Contact Us</a></p>
+</div>
+
+  </div>
+
+  <!-- HERO SECTION -->
+  <div class="main">
+    <div class="slider-container">
+      <div class="slides" id="slideImages">
+
+        <img src="/images/swiper1.jpg" alt="">
+        <img src="/images/swiper2.jpg" alt="">
+        <img src="/images/swiper3.jpg" alt="">
+        <img src="/images/swiper4.jpg" alt="">
+
+      </div>
+
+      <div class="hero-buttons">
+        <button class="btnslide" onclick="prevSlide()">❮</button>
+        <button class="shop">Shop Now</button>
+        <button class="btnslide" onclick="nextSlide()">❯</button>
+
+      </div>
+
+
+    </div>
+    <div class="dots" id="dotContainer"></div>
+    <h2 class="img-text">Level Up Your style with our summer collections</h2>
+
+    <!-- BRANDS -->
+    <div class="brands">
+      <h2 class="head-second">Brands</h2>
+      <div class="brands-cointainer">
+        <img src="/images/brands/chanel.2.webp" alt="">
+        <img src="/images/brands/ck.webp" alt="">
+        <img src="/images/brands/guess.webp" alt="">
+        <img src="/images/brands/gucci.webp" alt="">
+        <img src="/images/brands/d&g.webp" alt="">
+        <img src="/images/brands/adidas.webp" alt="">
+        <img src="/images/brands/levis.webp" alt="">
+        <img src="/images/brands/versace.webp" alt="">
+      </div>
+      <div class="container-para">
+        <h2 class="head-third">We provide best <br>
+          customer experiences.</h2>
+        <div class="vertical-line1"></div>
+        <p>We ensure our customers have the best shopping experience.
+        </p>
+      </div>
+
+
+      <ul class="brands-special">
+        <li class="brands-special-items">
+          <div>
+            <img class="brands-special-img" src="/images/brands/money-back.png" alt="">
+          </div>
+          <h3>Original Produts</h3>
+          <p>We provide money back guarantee if the product is not original.</p>
+        </li>
+        <li class="brands-special-items">
+          <div>
+            <img class="brands-special-img" src="/images/brands/smiley-face.png" alt="">
+          </div>
+          <h3>Satisfaction Guarantee</h3>
+          <p>Exchange the product you've purchased if it doesn't fit on you.</p>
+        </li>
+        <li class="brands-special-items">
+          <div>
+            <img class="brands-special-img" src="/images/brands/delivery-cart.png" alt="">
+          </div>
+          <h3>New arrival everyday</h3>
+          <p>We update our collections almost everyday.</p>
+        </li>
+        <li class="brands-special-items">
+          <div>
+            <img class="brands-special-img" src="/images/brands/fast-delivery.png" alt="">
+          </div>
+          <h3>Fast and free shipping</h3>
+          <p>We provide fast and free shipping for our amazing customers .</p>
+        </li>
+      </ul>
+
+    </div>
+    <div class="currated">
+      <h2 class="head-fourth">Currated Picks</h2>
+      <ul>
+        <div class="currated-img-container">
+          <li>
+            <img class="currated-img" src="/images/Currated/curated4.jpg" alt="">
+            <a class="btn-primary" href="#">
+              <p class="btn-text">Best Seller</p>
+            </a>
+          </li>
+          <li>
+            <img class="currated-img" src="/images/Currated/curated2.jpg" alt="">
+            <a class="btn-primary" href="">
+              <p class="btn-text">Shop for Men</p>
+            </a>
+          </li>
+          <li>
+            <img class="currated-img" src="/images/Currated/curated1.jpg" alt="">
+            <a class="btn-primary" href="">
+              <p class="btn-text">Shop for Women</p>
+            </a>
+          </li>
+          <li>
+            <img class="currated-img" src="/images/Currated/curated3.jpg" alt="">
+            <a class="btn-primary" href="">
+              <p class="btn-text">Trendings</p>
+            </a>
+        </div>
+      </ul>
+    </div>
+
+    <!-- FEATURED SECTION -->
+
+    <h2 class="head-fifth">Featured products</h2>
+
+    <div class="featured-container">
+      <div class="slider-track" id="slider">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <div class="sale-badge">SALE</div>
+          <img src="/images/Features/featured1.1.webp" alt="Jacket" />
+          <div class="product-info">
+            <div class="product-name">Jacket</div>
+            <div><span class="price">237.5$</span><span class="old-price">250$</span></div>
+            <div class="buttons">
+              <button><i class="fa-solid fa-cart-plus" style="color: #000000;"></i></button>
+              <button><i class="fa-solid fa-heart" style="color: #000000;"></i></button>
+            </div>
+
+
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+          <img src="/images/Features/featured2.1.webp" alt="Blazer" />
+          <div class="product-info">
+            <div class="product-name">Blazer</div>
+            <div><span class="price">250$</span></div>
+            <div class="buttons">
+              <button><i class="fa-solid fa-cart-plus" style="color: #000000;"></i></button>
+              <button><i class="fa-solid fa-heart" style="color: #000000;"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+          <img src="/images/Features/featured3.webp" alt="T-Shirt" />
+          <div class="product-info">
+            <div class="product-name">T-Shirt</div>
+            <div class="price"><span class="price">250$</span></div>
+            <div class="buttons">
+              <button><i class="fa-solid fa-cart-plus" style="color: #000000;"></i></button>
+              <button><i class="fa-solid fa-heart" style="color: #000000;"></i></button>
+            </div>
+
+
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+          <img src="/images/Features/featured4.2.webp" alt="Shirt" />
+          <div class="product-info">
+            <div class="product-name">Shirt</div>
+            <div><span class="price">250$</span></div>
+            <div class="buttons">
+              <button><i class="fa-solid fa-cart-plus" style="color: #000000;"></i></button>
+              <button><i class="fa-solid fa-heart" style="color: #000000;"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card">
+          <img src="/images/Features/featured5.5.webp" alt="Coat" />
+          <div class="product-info">
+            <div class="product-name">Coat</div>
+            <div><span class="price">250$</span></div>
+            <div class="buttons">
+              <button><i class="fa-solid fa-cart-plus" style="color: #000000;"></i></button>
+              <button><i class="fa-solid fa-heart" style="color: #000000;"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card">
+          <img src="/images/Features/featured6.1.webp" alt="Hoodie" />
+          <div class="product-info">
+            <div class="product-name">Hoodie</div>
+            <div><span class="price">250$</span></div>
+            <div class="buttons">
+              <button><i class="fa-solid fa-cart-plus" style="color: #000000;"></i></button>
+              <button><i class="fa-solid fa-heart" style="color: #000000;"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Navigation buttons -->
+      <div class="nav-buttons">
+        <button onclick="slidePrev()">‹</button>
+        <button onclick="slideNext()">›</button>
+      </div>
+    </div>
+
+    <!-- Offer sec -->
+    <div class="offer-banner">
+      <div class="offer-image"></div>
+      <div class="offer-content">
+        <h4>LIMITED OFFER</h4>
+        <h2>35% off this Friday<br>and get special gift</h2>
+        <button class="offer-btn">Grab it now →</button>
+      </div>
+    </div>
+
+    <!-- News letter -->
+    <div class="newsletter">
+      <h2 class="head-six">Subscribe to our newsletter to get <br> updates to our latest collections</h2>
+      <p class="newsletter-para">Get 20% off on your first order just by subscribing to our newsletter.</p>
+      <form action="">
+        <div>
+          <input class="newsletter-input" type="email" placeholder="Enter your email">
+          <button class="newsletter-btn" type="submit">Subscribe</button>
+        </div>
+      </form>
+      <p class="newsletter-para2">You will be able to unsubscribe at any time. <br>
+        Read our Privacy Policy <a href="">here</a></p>
+    </div>
+  </div>
+
+
+  <!-- Footer -->
+
+  <footer class="footer">
+    <ul class="footer-list">
+      <li class="footer-item"><a class="footer-item head-seven" href="">Nostra</a></li>
+      <li><a class="footertext" href="">Lorem ipsum dolor sit amet consectetur, <br>
+          adipisicing elit, Architecto.</a></li>
+    </ul>
+    <ul class="footer-list">
+      <li class="footer-item"><a class="footer-item" href="">Shop</a></li>
+      <li><a class="footertext" href="">All Collections </a></li>
+      <li><a class="footertext" href="">Winter Edition</a></li>
+      <li><a class="footertext" href="">Discount</a></li>
+    </ul>
+    <ul class="footer-list">
+      <li class="footer-item"><a class="footer-item" href="">Company</a></li>
+      <li><a class="footertext" href="">About Us</a></li>
+      <li><a class="footertext" href="">Contact</a></li>
+      <li><a class="footertext" href="">Affiliates</a></li>
+    </ul>
+    <ul class="footer-list">
+      <li class="footer-item"><a class="footer-item" href="">Support</a></li>
+      <li><a class="footertext" href="">FAQs</a></li>
+      <li><a class="footertext" href="">Cookie Policy</a></li>
+      <li><a class="footertext" href="">Terms Of Use</a></li>
+    </ul>
+      <ul class="footer-list">
+        <li class="footer-itemli">Payment Methods</li>
+        <li>
+          <img src="/images/visa.svg" alt="">
+          <img src="/images/mastercard.svg" alt="">
+          <img src="/images/paypal.svg" alt="">
+        </li>
+      </ul>
+      <div class="horizontal-line"></div>
+      <div class="footer-copyright">
+        <p>Copyright©2025. All right reserved.</p>
+      </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
