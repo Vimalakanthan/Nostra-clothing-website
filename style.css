@@ -605,7 +605,7 @@ ul{
 
     .offer-image {
       flex: 1;
-      background-image: url(/images/offer.jpg);
+      background-image: url(./images/offer.jpg);
       background-size: cover;
       background-position: center;
       min-height: 300px;
